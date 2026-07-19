@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerador de Memes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>😂 Gerador de Memes</h1>
+
+    <label class="upload-btn">
+      📂 Escolher uma imagem (ou use o fundo padrão)
+      <input type="file" id="file-input" accept="image/*" hidden>
+    </label>
+
+    <canvas id="canvas" width="500" height="500"></canvas>
+
+    <div class="controls">
+      <input type="text" id="top-text" placeholder="Texto de cima" value="QUANDO O CÓDIGO">
+      <input type="text" id="bottom-text" placeholder="Texto de baixo" value="FUNCIONA DE PRIMEIRA">
+      <input type="range" id="font-size" min="20" max="70" value="40">
+      <button id="download-btn">💾 Baixar meme</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
